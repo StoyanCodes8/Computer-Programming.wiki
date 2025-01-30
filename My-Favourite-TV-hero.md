@@ -1,7 +1,6 @@
 # MY FAVOURITE MOVIE CHARACTER
 
-I don't actually have only one favourite movie character.
-They are two!
+I don't actually have only one favorite movie character; I have two!
 >  - Tony Soprano
 
 ![Peak Male Physique](https://s3-us-west-2.amazonaws.com/prd-rteditorial/wp-content/uploads/2019/01/09165513/james-gandolfini-the-sopranos-700x380.jpg)
